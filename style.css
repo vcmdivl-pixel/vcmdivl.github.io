@@ -1,0 +1,137 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p{
+    position: absolute;
+}
+
+h1{
+    position: absolute;
+}
+
+.h1-2{
+    position: absolute;
+    letter-spacing: 0.2vh;
+    font-size: 5rem;
+    left: 2%;
+    top: 15vh;
+}
+
+h2{
+    position: absolute;
+    left: 8%;
+    top: 9.5vh;
+}
+
+.liga1{
+    width: 100%;
+    height: 9vh;
+}
+
+.logo{
+    background-image: url('rent-a-car.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    width: 21vh;
+    height: 7vh;
+    top: 1vh;
+}
+
+.letras-a{
+    height: 9vh;
+    width: 64%;
+    position: absolute;
+    left: 42vh;
+}
+
+.boton{
+    background: linear-gradient(to left, #3052C9 20%, #0022AD 60%);
+    position: absolute;
+    width: 16vh;
+    height: 7vh;
+    border-radius: 1vh;
+}
+
+.boton2{
+    border: solid black 0.2vh; 
+    position: absolute;
+    width: 16vh;
+    height: 7vh;
+    border-radius: 1vh;
+    left: 13%;
+    top: 63%;
+}
+
+.cabecera{
+    background-color: #BDE0FF;
+    position: relative;
+    width: 100%;
+    height: 130vh;
+}
+
+.premium{
+    background-color: #8FA8DB;
+    width: 25vh;
+    height: 6vh;
+    position: absolute;
+    border-radius: 3vh;
+    top: 15vh;
+    left: 2%;
+}
+
+.exi{
+    background-image: url('carros.jpg');
+    background-position: center;
+    background-size: cover;
+    width: 45%;
+    height: 50vh;
+    left: 52%;
+    top: 25%;
+    position: absolute;
+    border-radius: 1vh;
+}
+
+.liga2{
+    border: solid gray 0.2vh;
+    width: 92%;
+    height: 20vh;
+    top: 5vh;
+    position: relative;
+    border-radius: 1vh;
+    left: 4%;
+}
+
+.botones{
+    background-color: lightgrey;
+    width: 17%;
+    border-radius: 1vh;
+    height: 7vh;
+    position: absolute;
+}
+
+.botones2{
+    background: linear-gradient(to left, #3052C9 20%, #0022AD 60%);
+    width: 17%;
+    border-radius: 1vh;
+    height: 7vh;
+    position: absolute;
+}
+
+.final{
+    border: solid gray 0.2vh;
+    position: relative;
+    width: 30%;
+    height: 29vh;
+    border-radius: 1vh;
+}
+
+.img{
+    position: absolute;
+    left: 8%;
+    top: 3.5vh;
+}

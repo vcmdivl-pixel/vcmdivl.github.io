@@ -1,0 +1,187 @@
+body{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p{
+    position: absolute;
+}
+
+h1{
+    position: absolute;
+}
+
+.hh1{
+    position: absolute;
+    color: #0022AD;
+    font-size: 3rem;
+    left: 2%;
+}
+
+.agente{
+    text-align: center;
+    font-size: 2.2rem;
+}
+
+.olivio{
+    font-size: 2.9rem;
+    position: absolute;
+}
+
+.hh2{
+    position: absolute;
+    font-size: 3.5rem;
+}
+
+.h1-2{
+    position: absolute;
+    letter-spacing: 0.2vh;
+    font-size: 3.8rem;
+    left: 2%;
+    top: 15vh;
+}
+
+.liga1{
+    position: relative;
+    width: 100%;
+    height: 9vh;
+}
+
+.logo{
+    background-image: url('rent-a-car.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: absolute;
+    width: 19vh;
+    height: 7vh;
+    top: 1vh;
+    left: 2%;
+}
+
+.img{
+    position: absolute;
+    left: 87%;
+    top: 2vh;
+}
+
+.cabecera{
+    background-color: #a0d3ff;
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+
+.premium{
+    background-color: #8FA8DB;
+    width: 20vh;
+    height: 5vh;
+    position: absolute;
+    border-radius: 3vh;
+    top: 9vh;
+    left: 2%;
+}
+
+.boton{
+    background: linear-gradient(to left, #3052C9 20%, #0022AD 60%);
+    position: absolute;
+    width: 94%;
+    height: 5vh;
+    border-radius: 1vh;
+}
+
+.boton2{
+    border: solid gray 0.2vh;
+    position: absolute;
+    width: 94%;
+    height: 5vh;
+    border-radius: 1vh;
+}
+
+.exi{
+    background-image: url('carros.jpg');
+    background-position: center;
+    background-size: cover;
+    width: 94%;
+    height: 25vh;
+    left: 3%;
+    top: 70%;
+    position: absolute;
+    border-radius: 1vh;
+}
+
+.contenedor{
+    width: 100%;
+    height: 280vh;
+    top: 100%;
+    background-color: lightgray;
+    position: relative;
+}
+
+.cuadro{
+    background-color: white;
+    position: absolute;
+    top: 2%;
+    left: 8%;
+    width: 85%;
+    height: 60vh;
+    border-radius: 1vh;
+}
+
+.boton3{
+    background-color: lightgray;
+    position: absolute;
+    width: 80%;
+    left: 10%;
+    height: 5vh;
+    border-radius: 1vh;
+}
+
+.boton4{
+    background: linear-gradient(to left, #3052C9 20%, #0022AD 60%);
+    position: absolute;
+    width: 80%;
+    left: 10%;
+    height: 5vh;
+    border-radius: 1vh;
+    top: 85%;
+}
+
+.circulo{
+    background: linear-gradient(to left, #3052C9 20%, #0022AD 60%);
+    height: 8vh;
+    width: 8vh;
+    border-radius: 50%;
+    position: absolute;
+    left: 42%;
+}
+
+.div-casi{
+    width: 100%;
+    height: auto;
+    position: absolute;
+    left: 2%;
+}
+
+.services{
+    background: linear-gradient(to left, #3052C9 20%, #0022AD 60%);
+    width: 20vh;
+    height: 5vh;
+    position: absolute;
+    border-radius: 1vh;
+    top: 77%;
+    left: 2%;
+}
+
+.final{
+    background-image: url('arreglando.jpg');
+    background-position: center;
+    background-size: cover;
+    width: 94%;
+    height: 25vh;
+    left: 3%;
+    top: 81%;
+    position: absolute;
+    border-radius: 1vh;
+}
